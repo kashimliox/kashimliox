@@ -1,1 +1,1 @@
-# [![Anurag's GitHub stats](<图片URL>)](<统计服务链接>)
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=kashimliox&v=2)
